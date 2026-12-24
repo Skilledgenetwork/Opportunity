@@ -7,6 +7,38 @@
 <meta name="theme-color" content="#ffffff">
 <title>Your Next Opportunity</title>
 
+<!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{};ttq._o[e]=n||{};var n=d.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=d.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+  ttq.load('DCMNPTJC77U2RQ0NLBQ0');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+
+<!-- Lead conversion tracking for both action buttons -->
+<script>
+function trackLeadClick(event, link) {
+  event.preventDefault();
+
+  var destination = link.href;
+
+  if (window.ttq && typeof window.ttq.track === "function") {
+    window.ttq.track("Lead");
+
+    window.setTimeout(function () {
+      window.location.href = destination;
+    }, 350);
+  } else {
+    window.location.href = destination;
+  }
+}
+</script>
+
 <style>
 * {
   box-sizing: border-box;
@@ -202,7 +234,8 @@ body {
 
   <!-- FIRST BUTTON -->
   <a class="top-button" id="detailsButton"
-     href="https://chat.whatsapp.com/Ilxg0H7Wtr5LAh4pwlER5R?s=cl&p=a&iam=2">
+     href="https://chat.whatsapp.com/Ilxg0H7Wtr5LAh4pwlER5R?s=cl&p=a&iam=2"
+     onclick="trackLeadClick(event, this)">
     <span class="finger">👉</span>
     TAP HERE TO GET FULL DETAILS
   </a>
@@ -243,7 +276,8 @@ body {
   <!-- LAST BUTTON -->
   <div class="bottom-area">
     <a class="bottom-button" id="registerButton"
-       href="https://chat.whatsapp.com/Ilxg0H7Wtr5LAh4pwlER5R?s=cl&p=a&iam=2">
+       href="https://chat.whatsapp.com/Ilxg0H7Wtr5LAh4pwlER5R?s=cl&p=a&iam=2"
+       onclick="trackLeadClick(event, this)">
       <span class="finger">👉</span>
       CLICK HERE TO REGISTER NOW!
     </a>
