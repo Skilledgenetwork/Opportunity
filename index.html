@@ -31,10 +31,10 @@ function trackLeadClick(event, link) {
     window.ttq.track("Lead");
 
     window.setTimeout(function () {
-      window.location.href = destination;
+      window.open(destination, "_blank", "noopener,noreferrer");
     }, 350);
   } else {
-    window.location.href = destination;
+    window.open(destination, "_blank", "noopener,noreferrer");
   }
 }
 </script>
